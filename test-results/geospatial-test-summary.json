@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-03-09T04:55:07.849Z",
+  "totalGeospatialTests": 6,
+  "passed": 6,
+  "failed": 0,
+  "tests": [
+    {
+      "title": "saves and loads search with restored filters and map center",
+      "status": "passed"
+    },
+    {
+      "title": "filters by radius slider",
+      "status": "passed"
+    },
+    {
+      "title": "draws boundary and filters results",
+      "status": "passed"
+    },
+    {
+      "title": "loads map and marker elements",
+      "status": "passed"
+    },
+    {
+      "title": "centers map when suggestion selected",
+      "status": "passed"
+    },
+    {
+      "title": "shows required detail fields and amenity distance values",
+      "status": "passed"
+    }
+  ]
+}

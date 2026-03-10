@@ -1,0 +1,95 @@
+{
+  "success": true,
+  "numTotalTests": 9,
+  "numPassedTests": 9,
+  "numFailedTests": 0,
+  "testResults": [
+    {
+      "file": "C:\\Users\\Lenovo\\Desktop\\Realestate property finder\\tests\\integration\\saved-searches.test.js",
+      "status": "passed",
+      "assertionResults": [
+        {
+          "title": "saves and loads search with restored filters and map center",
+          "status": "passed",
+          "failureMessages": []
+        },
+        {
+          "title": "shows empty state when no searches",
+          "status": "passed",
+          "failureMessages": []
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\Lenovo\\Desktop\\Realestate property finder\\tests\\integration\\geospatial-search.test.js",
+      "status": "passed",
+      "assertionResults": [
+        {
+          "title": "filters by radius slider",
+          "status": "passed",
+          "failureMessages": []
+        },
+        {
+          "title": "draws boundary and filters results",
+          "status": "passed",
+          "failureMessages": []
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\Lenovo\\Desktop\\Realestate property finder\\tests\\integration\\property-filtering.test.js",
+      "status": "passed",
+      "assertionResults": [
+        {
+          "title": "filters by min and max price",
+          "status": "passed",
+          "failureMessages": []
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\Lenovo\\Desktop\\Realestate property finder\\tests\\integration\\map-initialization.test.js",
+      "status": "passed",
+      "assertionResults": [
+        {
+          "title": "loads map and marker elements",
+          "status": "passed",
+          "failureMessages": []
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\Lenovo\\Desktop\\Realestate property finder\\tests\\integration\\location-autocomplete.test.js",
+      "status": "passed",
+      "assertionResults": [
+        {
+          "title": "centers map when suggestion selected",
+          "status": "passed",
+          "failureMessages": []
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\Lenovo\\Desktop\\Realestate property finder\\tests\\integration\\map-interactions.test.js",
+      "status": "passed",
+      "assertionResults": [
+        {
+          "title": "highlights matching property card when marker clicked",
+          "status": "passed",
+          "failureMessages": []
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\Lenovo\\Desktop\\Realestate property finder\\tests\\integration\\property-detail-amenities.test.js",
+      "status": "passed",
+      "assertionResults": [
+        {
+          "title": "shows required detail fields and amenity distance values",
+          "status": "passed",
+          "failureMessages": []
+        }
+      ]
+    }
+  ]
+}
